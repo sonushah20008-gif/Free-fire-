@@ -1,0 +1,6 @@
+{
+  "name": "Garena Top-Up Center",
+  "description": "Free Fire diamond top-up center with instant diamond delivery, membership deals, and multiple payment methods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
